@@ -1,0 +1,20 @@
+order_id,order_date,customer,segment,region,product_category,units,unit_price,revenue
+1001,2025-11-03,Alfa Srl,Enterprise,Nord,Software,10,1200,12000
+1002,2025-11-05,Alfa Srl,Enterprise,Nord,Consulenza,20,400,8000
+1003,2025-11-08,Beta Spa,Mid-Market,Centro,Software,8,1200,9600
+1004,2025-11-12,Gamma Srl,SMB,Sud,Hardware,15,500,7500
+1005,2025-11-15,Delta Spa,Enterprise,Nord,Software,12,1200,14400
+1006,2025-11-18,Epsilon Srl,Mid-Market,Centro,Consulenza,10,400,4000
+1007,2025-11-22,Beta Spa,Mid-Market,Centro,Hardware,10,500,5000
+1008,2025-11-25,Zeta Srl,SMB,Nord,Hardware,8,500,4000
+1009,2025-11-28,Gamma Srl,SMB,Sud,Software,5,1200,6000
+2001,2026-11-02,Alfa Srl,Enterprise,Nord,Software,2,1200,2400
+2002,2026-11-06,Beta Spa,Mid-Market,Centro,Software,9,1200,10800
+2003,2026-11-09,Gamma Srl,SMB,Sud,Hardware,18,500,9000
+2004,2026-11-13,Delta Spa,Enterprise,Nord,Software,10,1200,12000
+2005,2026-11-16,Epsilon Srl,Mid-Market,Centro,Consulenza,12,400,4800
+2006,2026-11-20,Beta Spa,Mid-Market,Centro,Hardware,8,500,4000
+2007,2026-11-24,Zeta Srl,SMB,Nord,Hardware,6,500,3000
+2008,2026-11-27,Gamma Srl,SMB,Sud,Software,4,1200,4800
+2008,2026-11-27,Gamma Srl,SMB,Sud,Software,4,1200,4800
+2009,2026-11-29,Theta Srl,SMB,Sud,Consulenza,5,,2000
